@@ -1,3 +1,7 @@
+> **Archive Notice**: This repository is archived read-only to preserve historical v1/v2.1 release artifacts and update manifests. New releases have moved to [nemc-studio/releases](https://github.com/nemc-studio/releases).
+
+---
+
 # NeOmega releases
 
 Compiled NeOmega runtime packages, checksums, signed release manifests and release notes. No source code lives here.
